@@ -3,18 +3,6 @@
 # https://gethomepage.dev/configs/services/
 
 - Containers & Monitoring:
-    - Portainer:
-        href: https://portainer.rpi
-        description: obzerve dem containerz
-        icon: portainer.svg
-        server: my-docker
-        container: portainer
-        widget:
-          type: portainer
-          url: https://192.168.0.20:9443
-          env: 3
-          kubernetes: false
-          key: {{HOMEPAGE_VAR_KEY_PORTAINER}}
     - Dozzle:
         href: https://dozzle.rpi
         description: readz dem logz
