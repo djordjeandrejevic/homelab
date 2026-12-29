@@ -27,3 +27,6 @@ sonarr/config
 
 # prowlarr
 prowlarr/config
+
+# bazarr
+bazarr/config
